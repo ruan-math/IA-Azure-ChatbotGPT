@@ -1,0 +1,64 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 10px;
+  position: relative;
+}
+
+.image {
+  cursor: pointer;
+  position: relative;
+}
+
+.image img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+}
+
+.image:hover img {
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.2);
+}
+
+.details {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 10px 12px;
+  min-width: 200px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.details strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  word-break: break-all;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #ff4d4f;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  background: none;
+  padding: 4px 0;
+  transition: color 0.3s;
+}
+
+.logout-button:hover {
+  color: #d9363e;
+}
